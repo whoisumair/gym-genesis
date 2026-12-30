@@ -1,3 +1,5 @@
+![Gym Genesis](thumbnail.svg)
+
 # Gym Genesis — Gym Management
 
 **Live:** https://whoisumair.github.io/gym-genesis/
