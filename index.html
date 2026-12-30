@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gym Genesis — Gym Management</title>
+<meta name="description" content="Gym Genesis, a gym management platform: members, plans, attendance and revenue in one dashboard.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav"><span class="brand">Gym Genesis</span><span class="badge">Live</span></header>
+
+<main>
+  <section class="hero">
+    <h1>Members, plans and attendance — one dashboard.</h1>
+    <p class="lead">My university gym-management project, live on the web. Add a member, check them in, and watch the numbers update. Sample data stays in your browser.</p>
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <div class="layout">
+    <section class="card">
+      <h2>Add member</h2>
+      <form id="memberForm">
+        <label>Name<input name="name" required placeholder="e.g. Ahmed Raza"></label>
+        <label>Plan
+          <select name="plan">
+            <option value="3000">Monthly — Rs 3,000</option>
+            <option value="8000">Quarterly — Rs 8,000</option>
+            <option value="15000">Half-year — Rs 15,000</option>
+            <option value="25000">Yearly — Rs 25,000</option>
+          </select>
+        </label>
+        <label>Goal
+          <select name="goal">
+            <option>Build muscle</option><option>Lose weight</option>
+            <option>Strength</option><option>General fitness</option>
+          </select>
+        </label>
+        <button class="btn" type="submit">Add member</button>
+        <p class="feedback" id="feedback" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <div class="dash-head">
+        <h2>Members</h2>
+        <input id="search" type="search" placeholder="Search members…" aria-label="Search members">
+      </div>
+      <ul class="list" id="list"></ul>
+    </section>
+  </div>
+</main>
+<footer>Built by <a href="https://github.com/whoisumair">Umair Saeed</a> · Gym Genesis gym-management platform</footer>
+<script src="app.js"></script>
+</body>
+</html>
